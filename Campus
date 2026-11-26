@@ -600,6 +600,7 @@
     </else-if>
     <else-if type="chapter" match="any">
       <date date-parts="year" form="text" variable="issued" suffix=""/>
+      <text macro="publication-history"/>
       <text variable="locator" prefix=", p. "/>
     </else-if>
     <else-if type="article-journal" match="any">
