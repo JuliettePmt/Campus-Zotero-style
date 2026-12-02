@@ -207,8 +207,14 @@
     <text value="op. cit." font-style="italic"/>
     <text macro="citation-locator"/>
   </group>
+  <group>
+    <choose>
+      <if type="book" variable="medium" match="all">
+        <text value=" [v. n.]"/>
+      </if>
+    </choose>
+  </group>
 </macro>
-
 
 
 <macro name="blog-data">
