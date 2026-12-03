@@ -46,14 +46,14 @@
     <if type="chapter">
       <names variable="container-author" delimiter=", ">
         <name name-as-sort-order="all" sort-separator=" " initialize-with=". "
-              delimiter=", " et-al-min="4" et-al-use-first="3">
+              delimiter=", " et-al-min="2" et-al-use-first="2">
           <name-part name="family" font-variant="small-caps"/>
         </name>
         <et-al prefix=" " font-style="italic"/>
         <substitute>
           <names variable="editor" delimiter=", ">
             <name name-as-sort-order="all" sort-separator=" " initialize-with=". "
-                  delimiter=", " et-al-min="4" et-al-use-first="3">
+                  delimiter=", " et-al-min="2" et-al-use-first="2">
               <name-part name="family" font-variant="small-caps"/>
             </name>
             <et-al prefix=" " font-style="italic"/>
@@ -88,7 +88,7 @@
 
 <macro name="author">
   <names variable="author">
-    <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=" " delimiter-precedes-et-al="always" et-al-min="4" et-al-use-first="3" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
+    <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=" " delimiter-precedes-et-al="always" et-al-min="2" et-al-use-first="2" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
       <name-part name="family" font-variant="small-caps"/>
     </name>
     <et-al font-style="italic"/>
@@ -100,7 +100,7 @@
   
 <macro name="container-author">
   <names variable="container-author">
-      <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=", " delimiter-precedes-et-al="always" et-al-min="4" et-al-use-first="3" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
+      <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=", " delimiter-precedes-et-al="always" et-al-min="2" et-al-use-first="2" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
     <name-part name="family" font-variant="small-caps"/>
     </name>
   </names>
@@ -108,7 +108,7 @@
   
 <macro name="editor">
   <names variable="editor" font-style="normal" font-weight="normal">
-      <name font-style="normal" suffix="" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=", " delimiter-precedes-et-al="always" et-al-min="4" et-al-use-first="3" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
+      <name font-style="normal" suffix="" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="all" sort-separator=", " delimiter-precedes-et-al="always" et-al-min="2" et-al-use-first="2" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
       <name-part name="family" font-variant="small-caps"/>
     </name>
     <label form="short"/>
@@ -128,7 +128,7 @@
 <macro name="translator">
   <names variable="translator">
       <text value="traduit par "/>
-      <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="First" sort-separator=" " delimiter-precedes-et-al="always" et-al-min="4" et-al-use-first="3" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
+      <name font-style="normal" and="text" delimiter-precedes-last="never" initialize="false" initialize-with=". " name-as-sort-order="First" sort-separator=" " delimiter-precedes-et-al="always" et-al-min="2" et-al-use-first="2" et-al-subsequent-min="3" et-al-subsequent-use-first="2">
       <name-part name="family" text-case="capitalize-all" font-variant="normal"/>
     </name>
   </names>
@@ -534,7 +534,7 @@
 
 <!-- ********************************************* -->
 
-<citation et-al-min="3" et-al-use-first="2" disambiguate-add-names="true" disambiguate-add-givenname="true">
+<citation et-al-min="2" et-al-use-first="2" disambiguate-add-names="true" disambiguate-add-givenname="true">
 <layout suffix="" delimiter=" ; ">
   <group suffix = ".">
     <choose>
